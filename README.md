@@ -1,202 +1,101 @@
-# My Android Projects Collection 🚀
+# Android portfolio
 
-This repository contains a collection of Android applications that I have developed as part of my portfolio, showcasing a range of modern Android development practices and technologies.
+I’m **Ahmed Mahmoud Raba**, an Android developer who has shipped features in production apps for social networking and home services. I’m currently building Waraqy, an Android document scanner and organizer.
 
----
+## Featured apps
 
-# [CryptoTracker](https://github.com/AhmedRaba/CryptoTracker) 📊  
+<p align="center">
+  <a href="#wasla"><img src="assets/card-wasla.webp" width="48%" alt="Wasla, a published social networking app"></a>
+  <a href="#amel-tech"><img src="assets/card-amel-tech.webp" width="48%" alt="Amel Tech, a published home-services app"></a>
+</p>
+<p align="center">
+  <a href="#waraqy"><img src="assets/card-waraqy.webp" width="48%" alt="Waraqy, a document scanner in development"></a>
+  <a href="#crypto-tracker"><img src="assets/card-crypto.webp" width="48%" alt="Crypto Tracker, an Android project with public source code"></a>
+</p>
 
-A sleek and modern cryptocurrency tracking app built using **Jetpack Compose**. The app provides a list of cryptocurrencies with key details like market cap, price, and 24-hour changes. It also adapts to landscape mode to display both the coin list and detailed information on the same screen, utilizing **Adaptive Navigation** for an optimized user experience.
+### Wasla
 
-This app was developed as part of **Philipp Lackner’s course**, *The Best Practice Guide to Android Architecture*, showcasing the latest best practices in Android development.
+**Android Developer at Develop Network · October 2025 – October 2026**
 
-## Features ✨  
-- 📋 **Cryptocurrency List**: Displays a list of cryptocurrencies with real-time data, including:
-  - Market Cap
-  - Current Price
-  - 24-Hour Change
-- 📱 **Adaptive Navigation**:
-  - **Portrait Mode**: View the list or coin details individually.
-  - **Landscape Mode**: View both the list and selected coin details side by side for a master-detail experience.
-- 🧼 **Clean Architecture**: Ensures a modular, maintainable, and testable codebase.
-- 🚀 **Reactive and Modern Design** with MVI pattern.
+Wasla connects artists, critics, organizations, and collaborators. I helped develop and maintain its production Android app, working on multi-role sign-in, the social feed, real-time messaging, and push notifications.
 
-## Screenshots 📷  
+[Wasla on Google Play](https://play.google.com/store/apps/details?id=com.devnetwork.wasla)
 
-<div align="center">
+<details>
+<summary>See my contributions to Wasla</summary>
 
-| Coin List Screen                      | Coin Details Screen               |
-|--------------------------------------|----------------------------------|
-| <img src="https://github.com/user-attachments/assets/f5320169-5651-4ab1-bcda-9e60e8ff585f" width="300"/> | <img src="https://github.com/user-attachments/assets/a9c56f7d-64d6-4d6a-8eb7-ce701882b1fc" width="300"/> |
+- **Accounts and social features.** Multi-role authentication, OTP sign-in, posts, comments, reactions, sharing, artist profiles, and portfolios.
+- **Messaging and notifications.** Implemented chat with Firebase Realtime Database and integrated push notifications with Firebase Cloud Messaging.
+- **Discovery and collaboration.** Open Calls discovery, filtering, and application forms, plus collaboration requests, proposals, and invitations. I also worked on events, news, reviews, and an AI chatbot integration.
+- **Navigation and languages.** Implemented deep links to specific content and supported Arabic and English.
 
-| Landscape Screen                     |
-|-------------------------------------|
-| <img src="https://github.com/user-attachments/assets/4b55dcfe-929f-4b63-915a-ebc14561c108" width="700"/> |
+**Stack** · Kotlin, Jetpack Compose, Clean Architecture, MVVM, Coroutines, Flow, Hilt, Retrofit, Paging 3, Firebase, WorkManager, Google Maps, Media3 / ExoPlayer, and Coil.
 
-</div>
+The Android codebase had approximately 32 API services and 84 use cases.
 
+</details>
 
-## 🎬 Demo
+### Amel Tech
 
-<div align="center">
-  <video src="https://github.com/user-attachments/assets/199f1549-8ae8-40d6-acb5-b04fd3d5d99d" width="400" />
-</div>
+**Freelance Android Developer at PithSoft · January 2025 – September 2025**
 
+Amel Tech helps people find home-service providers. I worked in the existing Android codebase, where I integrated a WebView payment flow and updated the image-cropping library.
 
-## Technologies Used 🛠️  
-- **Jetpack Compose**
-- **Kotlin**
-- **Koin**
-- **Ktor**
-- **Adaptive Navigation**
-- **MVI Architecture**
-- **Clean Architecture**
+[Amel Tech on Google Play](https://play.google.com/store/apps/details?id=com.mrhbaa.ameltech)
 
----
+<details>
+<summary>See my contributions to Amel Tech</summary>
 
-# [📰 News App](https://github.com/AhmedRaba/NewsApp)
+- **Payment flow.** Integrated payments inside the app using WebView.
+- **Photo cropping.** Fixed and updated the deprecated ImageCropper library to restore cropping and maintain compatibility.
 
-An Android News application developed using **Kotlin**, **MVVM**, **XML layouts**, and **Clean Multi-Module Architecture**.
+**Stack** · Kotlin, XML layouts, MVVM, Clean Architecture, Firebase, and WebView.
 
-## 📱 Features
+</details>
 
-- Splash Screen with logo animation  
-- Home Screen: News listing with:
-  - Image, title, description, date
-  - Favorite button toggle
-  - Pull-to-refresh  
-- Shimmer loading effect  
-- Details Screen: Full article with image, author, content, and save/share actions  
-- Favorite Screen: Only saved articles  
-- Profile Screen: Static user info and logout button
+### Waraqy
 
-## 🧰 Tech Stack
+**Personal Android app · In development**
 
-- **Kotlin**
-- **MVVM** with **ViewModel** & **LiveData**
-- **Retrofit**
-- **Room**
-- **Dagger Hilt**
-- **Coil**
-- **Shimmer**
-- **Multi-module Clean Architecture**
-- **XML layouts**
-- **Dark Mode Support**
+Scan multiple documents in one shot or import PDFs and images. Organize them in folders, find them through search, and preview them in the app.
 
-## 🗂 Project Structure
+[Browse the full Waraqy gallery](https://ahmedraba.github.io/#waraqy-screenshots)
 
-- **app**: UI Layer (Fragments, ViewModels, Adapters)  
-- **domain**: UseCases, Entities, and Interfaces  
-- **data**: Repository implementation, Room DAO, Retrofit API
+<details>
+<summary>Preview the scanner and document library</summary>
 
-## ✅ Bonus Features
+<p align="center">
+  <a href="assets/waraqy-scanner.webp"><img src="assets/waraqy-scanner.webp" width="33%" alt="Waraqy camera preview with three documents outlined"></a>
+  <a href="assets/waraqy-library.webp"><img src="assets/waraqy-library.webp" width="33%" alt="Waraqy document library with search and filters"></a>
+</p>
 
-- ✅ Favorite screen  
-- ✅ Shimmer loading  
-- ✅ Dark mode  
-- ✅ Pull-to-refresh  
-- ✅ Undo delete with Snackbar  
-- ✅ Offline access to saved news
+**Stack** · Kotlin, Jetpack Compose, Material 3, Hilt, and Navigation 3.
 
-## 🎬 Demo
+</details>
 
-<div align="center">
-  <video src="https://github.com/user-attachments/assets/092bd87b-e617-47ea-a62d-f469d3b23221" width="400" />
-</div>
+### Crypto Tracker
 
-## 📦 APK Download
+**Course project · Public source code**
 
-📱 [Download APK](https://drive.google.com/file/d/1VGGhOkWCSerL9IXxAWXZKcJQ05n4-9Yi/view?usp=drive_link)
+An adaptive coin browser that pairs the coin list with a price chart in landscape and shows them individually in portrait. I built it during Philipp Lackner’s *The Best Practice Guide to Android Architecture* course.
 
----
+[Crypto Tracker source code](https://github.com/AhmedRaba/CryptoTracker)
 
-# [DevStore](https://github.com/AhmedRaba/DevStore)
+<details>
+<summary>See the landscape layout and stack</summary>
 
-Welcome to Codespire, a Dev Store app designed to manage and sell coding projects across various categories. This Android application includes features for user authentication, project ratings, and secure payments. This is my graduation project which I got (A) for.
+<p align="center">
+  <a href="assets/crypto-landscape.webp"><img src="assets/crypto-landscape.webp" width="96%" alt="Crypto Tracker in landscape with a coin list beside the selected coin’s chart"></a>
+</p>
 
-## Features 🌟
+**Stack** · Kotlin, Jetpack Compose, adaptive navigation, MVI, Ktor, and Koin.
 
-- User Authentication 🔒
-- Project Management 📁
-- Project Ratings ⭐
-- Payment Integration 💳
-- BottomNavigationView 🧭
+</details>
 
-## Technologies Used 🛠️
+## Graduation project
 
-- **Retrofit**
-- **SharedPreferences**
-- **MVVM**
-- **Navigation Component**
-- **Material Design**
-- **Coroutines**
+[DevStore](https://github.com/AhmedRaba/graduation-project) · A marketplace for coding projects with product search, details, and checkout.
 
-## Demo 🎥
+## Contact
 
-
-[Watch Demo Video](https://drive.google.com/file/d/1acc2kCVpB-UGK5SZIRy751ioOpXG1S9K/view?usp=drive_link)
-
----
-
-# [QuoteApp](https://github.com/AhmedRaba/QuoteApp) 💬
-
-An Android app that fetches quotes from API Ninjas and allows users to save, share, and manage them locally using Room.
-
-## Features
-
-- Fetch & display quotes
-- Add to favorites
-- Share quotes
-- Browse by category
-- Save as image
-- Material Design UI
-
-## Tech Stack
-
-- **Retrofit**
-- **Room**
-- **MVVM**
-- **Navigation Component**
-- **Material Design**
-- **Coroutines**
-- **Dagger Hilt**
-
-<div align="center">
-  <video src="https://github.com/AhmedRaba/QuoteApp/assets/83189595/7a807100-43ef-459c-b503-f79b5619c6b9" width="400" />
-</div>
-
----
-
-# [To-Do List App](https://github.com/AhmedRaba/TodoApp) 📝
-
-A simple and intuitive To-Do List app with modern Android practices.
-
-## Features
-
-- Add/Edit/Delete tasks by date
-- Clean and responsive UI
-- Local data storage with Room
-
-## Screenshots
-
-<div align="center">
-
-| Task List | Add Task | Edit Task |
-|-----------|----------|-----------|
-| <img src="https://github.com/user-attachments/assets/a6572b9d-77e5-4de4-99db-d0626eda36f6" width="300"/> | <img src="https://github.com/user-attachments/assets/b03b8acd-285b-4cbf-9ea3-7f7b0ca05126" width="300"/> | <img src="https://github.com/user-attachments/assets/88e99210-b8d6-4033-82ff-8b983776993c" width="300"/> |
-
-</div>
-
-## Tech Stack
-
-- **MVVM**
-- **Room**
-- **LiveData & ViewModel**
-- **Navigation Component**
-
----
-
-## 👤 Author
-
-**Ahmed Raba**  
-[GitHub Profile](https://github.com/AhmedRaba)
+[Email](mailto:ahmedrapa91@gmail.com) · [LinkedIn](https://www.linkedin.com/in/ahmed-raba-636965256/) · [Portfolio website](https://ahmedraba.github.io/) · [GitHub profile](https://github.com/AhmedRaba)
